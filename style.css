@@ -1,0 +1,10 @@
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+    object-fit: cover;
+}
+body{text-align: center;}
+font-family: "Arial";
+background-color: "Arial";
+color: purple
